@@ -6,7 +6,7 @@ A shared white board built for University of Illinois at Springfield CSC 478 sec
 **Programmer Lead:** Aras Vitkus<br>
 **Test Lead:** Vance Dhooge<br><br>
 
-**Project Plan:**<br>
+**1 Project Plan:**<br>
 * [1.1 Scope Statement](https://github.com/pindr0p/WeSketch/wiki/1.1-Scope-Statement)
 * [1.2 Tools and Standards](https://github.com/pindr0p/WeSketch/wiki/1.2-Tools-and-Standards)
 * [1.3 Organizational Chart](https://github.com/pindr0p/WeSketch/wiki/1.3-Organizational-Chart)
