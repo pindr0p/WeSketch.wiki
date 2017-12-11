@@ -11,4 +11,8 @@ A shared white board built for University of Illinois at Springfield CSC 478 sec
 * [1.2 Tools and Standards](https://github.com/pindr0p/WeSketch/wiki/1.2-Tools-and-Standards)
 * [1.3 Organizational Chart](https://github.com/pindr0p/WeSketch/wiki/1.3-Organizational-Chart)
 * [1.4 Gantt Chart](https://github.com/pindr0p/WeSketch/wiki/1.4-Gantt-Chart)
-* [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)
+* [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)<br><br>
+
+**2 Programmers Manual:**<br>
+
+**[3 Known Issues]()**
