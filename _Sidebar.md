@@ -3,3 +3,4 @@
 * [1.2 Tools and Standards](https://github.com/pindr0p/WeSketch/wiki/1.2-Tools-and-Standards)
 * [1.3 Organizational Chart](https://github.com/pindr0p/WeSketch/wiki/1.3-Organizational-Chart)
 * [1.4 Gantt Chart](https://github.com/pindr0p/WeSketch/wiki/1.4-Gantt-Chart)
+* [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)
