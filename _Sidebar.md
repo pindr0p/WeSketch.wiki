@@ -11,6 +11,6 @@
 * [2.3 Architecture Diagrams](https://github.com/pindr0p/WeSketch/wiki/2.3-Architecture-Diagrams)
 * [2.4 Data Diagram](https://github.com/pindr0p/WeSketch/wiki/2.4-Data-Diagram)<br><br>
 **3 Testing Documentation**
-* [3.1 WeSketch Tests](https://github.com/pindr0p/WeSketch/wiki/WeSketch-Tests)
-* [3.2 WeSketch API Tests]()<br><br>
+* [3.1 WeSketch Black Box Tests](https://github.com/pindr0p/WeSketch/wiki/WeSketch-Tests)
+* [3.2 WeSketch Unit Tests]()<br><br>
 **[4 Known Issues](https://github.com/pindr0p/WeSketch/wiki/Known-Issues)**
