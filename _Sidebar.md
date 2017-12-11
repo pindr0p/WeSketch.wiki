@@ -8,3 +8,4 @@
 **2 Programmers Manual**
 * [2.1 Requirements Documentation](https://github.com/pindr0p/WeSketch/wiki/2.1-Requirements-Documentation)
 * [2.2 Project Requirements](https://github.com/pindr0p/WeSketch/wiki/2.2-Project-Requirements)
+* [2.3 Architecture Diagrams](https://github.com/pindr0p/WeSketch/wiki/2.3-Architecture-Diagrams)
