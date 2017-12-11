@@ -7,3 +7,4 @@
 * [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)<br><br>
 **2 Programmers Manual**
 * [2.1 Requirements Documentation](https://github.com/pindr0p/WeSketch/wiki/2.1-Requirements-Documentation)
+* [2.2 Project Requirements](https://github.com/pindr0p/WeSketch/wiki/2.2-Project-Requirements)
