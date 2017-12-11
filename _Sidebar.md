@@ -10,4 +10,5 @@
 * [2.2 Project Requirements](https://github.com/pindr0p/WeSketch/wiki/2.2-Project-Requirements)
 * [2.3 Architecture Diagrams](https://github.com/pindr0p/WeSketch/wiki/2.3-Architecture-Diagrams)
 * [2.4 Data Diagram](https://github.com/pindr0p/WeSketch/wiki/2.4-Data-Diagram)<br><br>
+**3 Testing Documentation**<br><br>
 **[4 Known Issues](https://github.com/pindr0p/WeSketch/wiki/Known-Issues)**
