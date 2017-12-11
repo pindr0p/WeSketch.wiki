@@ -1,6 +1,9 @@
-* [Home](https://github.com/pindr0p/WeSketch/wiki)
+* [Home](https://github.com/pindr0p/WeSketch/wiki)<br><br>
+**Project Plan**
 * [1.1 Scope Statement](https://github.com/pindr0p/WeSketch/wiki/1.1-Scope-Statement)
 * [1.2 Tools and Standards](https://github.com/pindr0p/WeSketch/wiki/1.2-Tools-and-Standards)
 * [1.3 Organizational Chart](https://github.com/pindr0p/WeSketch/wiki/1.3-Organizational-Chart)
 * [1.4 Gantt Chart](https://github.com/pindr0p/WeSketch/wiki/1.4-Gantt-Chart)
-* [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)
+* [1.5 Configuration Management](https://github.com/pindr0p/WeSketch/wiki/1.5-Configuration-Management)<br><br>
+**Programmers Manual**
+* [2.1 Requirements Documentation](https://github.com/pindr0p/WeSketch/wiki/2.1-Requirements-Documentation)
