@@ -6,7 +6,9 @@ A shared white board built for University of Illinois at Springfield CSC 478 sec
 **Programmer Lead:** Aras Vitkus<br>
 **Test Lead:** Vance Dhooge<br><br>
 
-Want to get started?  Use the [user manual](https://github.com/pindr0p/WeSketch/raw/Dev/docs/WeSketch_User_Manual.docx) to get the app installed and start using the app.<br><br>
+**Quick Start:**<br>
+* [User Manual](https://github.com/pindr0p/WeSketch/raw/Dev/docs/WeSketch_User_Manual.docx)
+* [Installer](http://downloads.teaminfinityuis.com/WSDownloads/WeSketchInstaller.zip)<br><br>
 
 **1 Project Plan:**<br>
 * [1.1 Scope Statement](https://github.com/pindr0p/WeSketch/wiki/1.1-Scope-Statement)
