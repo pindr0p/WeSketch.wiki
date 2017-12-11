@@ -23,4 +23,4 @@ Want to get started?  Use the [user manual](https://github.com/pindr0p/WeSketch/
 
 **3 Testing Documentation:**<br>
 
-**[4 Known Issues]()**
+**[4 Known Issues](https://github.com/pindr0p/WeSketch/wiki/Known-Issues)**
