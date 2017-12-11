@@ -16,5 +16,8 @@ A shared white board built for University of Illinois at Springfield CSC 478 sec
 **2 Programmers Manual:**<br>
 * [2.1 Requirements Documentation](https://github.com/pindr0p/WeSketch/wiki/2.1-Requirements-Documentation)
 * [2.2 Project Requirements](https://github.com/pindr0p/WeSketch/wiki/2.2-Project-Requirements)
+* [2.3 Architecture Diagrams](https://github.com/pindr0p/WeSketch/wiki/2.3-Architecture-Diagrams)<br><br>
 
-**[3 Known Issues]()**
+**3 Testing Documentation:**<br>
+
+**[4 Known Issues]()**
