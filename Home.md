@@ -22,7 +22,7 @@ Want to get started?  Use the [user manual](https://github.com/pindr0p/WeSketch/
 * [2.4 Data Diagram](https://github.com/pindr0p/WeSketch/wiki/2.4-Data-Diagram)<br><br>
 
 **3 Testing Documentation:**<br>
-* [3.1 WeSketch Tests](https://github.com/pindr0p/WeSketch/wiki/WeSketch-Tests)
-* [3.2 WeSketch API Tests]()<br><br>
+* [3.1 WeSketch Black Box Tests](https://github.com/pindr0p/WeSketch/wiki/WeSketch-Tests)
+* [3.2 WeSketch UnitTests]()<br><br>
 
 **[4 Known Issues](https://github.com/pindr0p/WeSketch/wiki/Known-Issues)**
