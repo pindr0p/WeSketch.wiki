@@ -23,6 +23,6 @@ Want to get started?  Use the [user manual](https://github.com/pindr0p/WeSketch/
 
 **3 Testing Documentation:**<br>
 * [3.1 WeSketch Black Box Tests](https://github.com/pindr0p/WeSketch/wiki/WeSketch-Tests)
-* [3.2 WeSketch UnitTests]()<br><br>
+* [3.2 WeSketch Unit Tests]()<br><br>
 
 **[4 Known Issues](https://github.com/pindr0p/WeSketch/wiki/Known-Issues)**
